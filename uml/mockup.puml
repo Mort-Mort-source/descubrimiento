@@ -1,0 +1,18 @@
+@startsalt
+{*Browser Window
+
+---
+[regresar][adelante][actualizar][inicio
+http://www.example.com] | [:]
+---
+
+
+{#
+Nombre del servicio | Direccion IP |Estado 
+Servicio de autenticacion | ce172.18.3.15 | activo
+servicio de streaming | 192.168.1.15 | activo
+servicio de correo | 10.0.10.18 | NA
+}
+}
+
+@endsalt

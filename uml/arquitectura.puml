@@ -1,0 +1,14 @@
+@startuml arquitectura
+title Arquitectura del Servicio de Descubrimiento
+
+component [Servicio de Descubrimiento] as sd
+component [Cliente de registro] as cr
+component [Cliente de Descubrimiento] as cd
+
+sd <--> cr : peticion de registro
+sd <--> cd : peticion de descubrimiento
+
+note left of sd: Servicio que tiene la lista de\n los servicios registrados
+note right of cr: Cliente que registra su servicio\n en el Servicio de Descubrimiento
+note right of cd: Cliente que consulta el Servicio de\n  Descubrimiento para encontrar servicios\n disponibles
+@enduml
